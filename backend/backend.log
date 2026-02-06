@@ -1,0 +1,99 @@
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
+[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+DB env in app: {
+  DB_HOST: 'localhost',
+  DB_USER: 'bookuser',
+  DB_PASS: '<set>',
+  DB_NAME: 'bookbarn',
+  DB_PORT: '3306 (default)'
+}
+Backend running on port 3000
